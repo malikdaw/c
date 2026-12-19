@@ -1,0 +1,101 @@
+[
+ {
+  "sku": "HM-760203",
+  "name": "نيو بورت سمك فيليه أبيض مجمد 700 غرام",
+  "image_url": "https://cdn.mafrservices.com/sys-master-root/hcc/ha0/49498150666270/760203_main.jpg",
+  "local": null,
+  "file": "HM-760203.jpg",
+  "sha256": "85532445c918b1bb4ce837892cbdf5bcaeaca5439fb434669e0f68f9647e9918",
+  "width": 1700,
+  "height": 1700,
+  "bytes": 96554
+ },
+ {
+  "sku": "HM-852439",
+  "name": "شيشبرك جبنة موزاريلا 500 غرام",
+  "image_url": "https://cdn.mafrservices.com/pim-content/JOR/media/product/852439/1790506200/852439_main.jpg",
+  "local": null,
+  "file": "HM-852439.jpg",
+  "sha256": "e8b838b2e8bb164f58d19b01947f7d1a9410376db5aae784b046bca960c1286d",
+  "width": 1700,
+  "height": 1700,
+  "bytes": 59915
+ },
+ {
+  "sku": "HM-705511",
+  "name": "جوردينا سناك جبنة حلوم 600 غرام",
+  "image_url": "https://cdn.mafrservices.com/sys-master-root/hae/h26/17191126925342/705511_main.jpg",
+  "local": null,
+  "file": "HM-705511.jpg",
+  "sha256": "947c67c4573f097041431938a32d4549a9fa382c05d21fc80ab7aa5720e74bcc",
+  "width": 1700,
+  "height": 1700,
+  "bytes": 86582
+ },
+ {
+  "sku": "HM-705512",
+  "name": "جوردينا سناك جبنة حلوم وزعتر 600 غرام",
+  "image_url": "https://cdn.mafrservices.com/sys-master-root/h94/h29/33916816359454/705512_main.jpg",
+  "local": null,
+  "file": "HM-705512.jpg",
+  "sha256": "8514c8b829ed3c98558f7af9152258669586055366a9ece96c1d337b35d9227b",
+  "width": 1700,
+  "height": 1700,
+  "bytes": 59617
+ },
+ {
+  "sku": "HM-856990",
+  "name": "نبيل كرات جبنة كاممبير مقرمشة 300 غرام",
+  "image_url": "https://cdn.mafrservices.com/pim-content/JOR/media/product/856990/1790843408/856990_main.jpg",
+  "local": null,
+  "file": "HM-856990.jpg",
+  "sha256": "d274beef8ca73922a031752e6d119e7773decdc8ccf4fc025419105bc7193293",
+  "width": 1700,
+  "height": 1700,
+  "bytes": 95449
+ },
+ {
+  "sku": "HM-9707",
+  "name": "نبيل سمبوسك بجبنة الحلوم 300 غرام",
+  "image_url": "https://cdn.mafrservices.com/sys-master-root/h6f/h79/11922735267870/9707_main.jpg",
+  "local": null,
+  "file": "HM-9707.jpg",
+  "sha256": "e6f9cb641660662047769c87bc92ca818df3ed15cfe939ef4e6c2c9def960be5",
+  "width": 1700,
+  "height": 1700,
+  "bytes": 88873
+ },
+ {
+  "sku": "HM-9723",
+  "name": "نبيل أقراص كبة محشية باللحم البقري والبصل 500 غرام",
+  "image_url": "https://cdn.mafrservices.com/sys-master-root/h39/h24/9869253115934/9723_main.jpg",
+  "local": null,
+  "file": "HM-9723.jpg",
+  "sha256": "400eec9634060cc09baa0f8550cc1c2a652d0a31d6c4031fed4fd9514b88560c",
+  "width": 1700,
+  "height": 1700,
+  "bytes": 87656
+ },
+ {
+  "sku": "HM-9682",
+  "name": "نبيل كبة بطاطا باللحمة 450 غرام",
+  "image_url": "https://cdn.mafrservices.com/sys-master-root/h7f/he9/11922736414750/9682_main.jpg",
+  "local": null,
+  "file": "HM-9682.jpg",
+  "sha256": "9e1dec74cf888b1ed705bb122ee2b548a6cf9d7c112b980c447dc31bd06d310f",
+  "width": 1700,
+  "height": 1700,
+  "bytes": 81533
+ },
+ {
+  "sku": "HM-668495",
+  "name": "نبيل أصابع الجبنة المقرمشة 400 غرام",
+  "image_url": "https://cdn.mafrservices.com/pim-content/JOR/media/product/668495/1790503200/668495_main.jpg",
+  "local": null,
+  "file": "HM-668495.jpg",
+  "sha256": "dc15ede2808379ec3d5d4d0beb1a44ecb3fe1288f233e40d6d097a30cfe37a60",
+  "width": 1700,
+  "height": 1700,
+  "bytes": 137325
+ }
+]
